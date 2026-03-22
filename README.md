@@ -1,79 +1,85 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# 🛡️ UPIBalanceGuard
 
-# Getting Started
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Android-blue.svg)](android/)
+[![React Native](https://img.shields.io/badge/Framework-React%20Native-61DAFB.svg?logo=react&logoColor=white)](https://reactnative.dev/)
 
->**Note**: Make sure you have completed the [React Native - Environment Setup](https://reactnative.dev/docs/environment-setup) instructions till "Creating a new application" step, before proceeding.
+**UPIBalanceGuard** is a premium-grade Android financial utility designed to monitor UPI transactions, track account balances, and provide actionable smart insights strictly through local device processing. 
 
-## Step 1: Start the Metro Server
+By analyzing SMS headers and templates from major Indian banks in real-time or periodically, it ensures your financial footprint remains detailed, categorized, and private.
 
-First, you will need to start **Metro**, the JavaScript _bundler_ that ships _with_ React Native.
+---
 
-To start Metro, run the following command from the _root_ of your React Native project:
+## ✨ Key Features
 
-```bash
-# using npm
-npm start
+*   📡 **Real-Time SMS Listening**: Instantly captures transaction alerts to update your dashboard without manual entry.
+*   🧠 **Modular Intelligence Engines**:
+    *   `ParserEngine`: Highly accurate template matching for bank SMS payloads.
+    *   `CategoryEngine`: Automatic classification of expenses (Food, Bills, Shopping, etc.).
+    *   `AnomalyEngine`: Flags unusual spikes or unauthorized frequency in transaction streams.
+    *   `BalanceEngine`: Maintains a historical reconciled ledger using inferred and absolute balance hints.
+*   🔒 **Privacy by Design**: Works **completely offline**. No APIs or remote servers process your SMS logs or transaction details.
+*   📁 **CSV Exporting**: Securely share or archive your records instantly directly from headers.
+*   ⚙️ **Robust Background Sync**: Integrates native Android components (`SmsBackupWorker`, restarters) to keep syncing consistently alive.
 
-# OR using Yarn
-yarn start
-```
+---
 
-## Step 2: Start your Application
+## 🏗️ Technical Architecture
 
-Let Metro Bundler run in its _own_ terminal. Open a _new_ terminal from the _root_ of your React Native project. Run the following command to start your _Android_ or _iOS_ app:
+*   **Frontend & UX**: React Native + TypeScript for responsive rendering and smart data views.
+*   **Background Services**: Android Native Java integrations for high-reliability SMS reception listening and restart guards.
+*   **Data Tier**: Performance-tuned parsing mechanics designed to execute within low memory footprints during continuous streams.
 
-### For Android
+---
 
-```bash
-# using npm
-npm run android
+## 🏃 Getting Started
 
-# OR using Yarn
-yarn android
-```
+### Prerequisites
 
-### For iOS
+*   [React Native - Environment Setup](https://reactnative.dev/docs/environment-setup) completes up to the "Creating a new application" step.
+*   Android SDK correctly populated with appropriate build-tools triggers.
 
-```bash
-# using npm
-npm run ios
+### Installation
 
-# OR using Yarn
-yarn ios
-```
+1.  **Clone down the repository**
+    ```bash
+    git clone https://github.com/MUVVA-MANIKANTA/UPIBalanceGuard.git
+    cd UPIBalanceGuard
+    ```
 
-If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
+2.  **Install JavaScript Dependencies**
+    ```bash
+    npm install
+    # OR using Yarn
+    yarn install
+    ```
 
-This is one way to run your app — you can also run it directly from within Android Studio and Xcode respectively.
+### Running the App
 
-## Step 3: Modifying your App
+1.  **Start the Metro Bundler in terminal 1**:
+    ```bash
+    npm start
+    ```
 
-Now that you have successfully run the app, let's modify it.
+2.  **Deploy onto your Android Target in terminal 2**:
+    ```bash
+    npm run android
+    ```
 
-1. Open `App.tsx` in your text editor of choice and edit some lines.
-2. For **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> (on Window and Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (on macOS)) to see your changes!
+---
 
-   For **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload the app and see your changes!
+## 📌 Usage Hints
 
-## Congratulations! :tada:
+To get accurate telemetry instantly:
+1.  **Allow SMS Permissions**: The system operates purely on SMS triggers. Denying will lock functionality.
+2.  **Whitelist Background Processing**: Based on your Android Manufacturer details (MIUI, Samsung), disable aggressive battery optimizations to safeguard the native Listener thread triggers from freezing.
 
-You've successfully run and modified your React Native App. :partying_face:
+---
 
-### Now what?
+## 🤝 Contributions
 
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [Introduction to React Native](https://reactnative.dev/docs/getting-started).
+Feel free to open an issue or submit a pull request for new Bank Templates coverage inside the `parserEngine.ts` node nodes tree.
 
-# Troubleshooting
+---
 
-If you can't get this to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+*Developed with focus for Financial Literacy and local privacy setups.*
