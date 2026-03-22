@@ -1,0 +1,122 @@
+﻿> Task :gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:inspectClassesForKotlinIC UP-TO-DATE
+package.xml parsing problem. unexpected element (uri:"", local:"abis"). Expected elements are <{}vendor>,<{}codename>,<{}base-extension>,<{}abi>,<{}api-level>,<{}extension-level>,<{}tag>
+package.xml parsing problem. unexpected element (uri:"", local:"translatedAbis"). Expected elements are <{}vendor>,<{}codename>,<{}base-extension>,<{}abi>,<{}api-level>,<{}extension-level>,<{}tag>
+Checking the license for package Android SDK Build-Tools 33 in C:\Users\manik\AppData\Local\Android\Sdk\licenses
+License for package Android SDK Build-Tools 33 accepted.
+Preparing "Install Android SDK Build-Tools 33 (revision: 33.0.0)".
+"Install Android SDK Build-Tools 33 (revision: 33.0.0)" ready.
+Installing Android SDK Build-Tools 33 in C:\Users\manik\AppData\Local\Android\Sdk\build-tools\33.0.0
+"Install Android SDK Build-Tools 33 (revision: 33.0.0)" complete.
+"Install Android SDK Build-Tools 33 (revision: 33.0.0)" finished.
+package.xml parsing problem. unexpected element (uri:"", local:"abis"). Expected elements are <{}vendor>,<{}codename>,<{}base-extension>,<{}abi>,<{}api-level>,<{}extension-level>,<{}tag>
+package.xml parsing problem. Errors limit exceeded. To receive all errors set com.sun.xml.bind logger to FINEST level.
+package.xml parsing problem. unexpected element (uri:"", local:"translatedAbis"). Expected elements are <{}vendor>,<{}codename>,<{}base-extension>,<{}abi>,<{}api-level>,<{}extension-level>,<{}tag>
+> Task :app:buildCodegenCLI SKIPPED
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generatePackageList
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :react-native-android-sms-listener:preBuild UP-TO-DATE
+> Task :react-native-android-sms-listener:preDebugBuild UP-TO-DATE
+> Task :react-native-android-sms-listener:compileDebugAidl NO-SOURCE
+> Task :react-native-async-storage_async-storage:preBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preDebugBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugAidl NO-SOURCE
+> Task :react-native-permissions:preBuild UP-TO-DATE
+> Task :react-native-permissions:preDebugBuild UP-TO-DATE
+> Task :react-native-permissions:compileDebugAidl NO-SOURCE
+> Task :react-native-push-notification:preBuild UP-TO-DATE
+> Task :react-native-push-notification:preDebugBuild UP-TO-DATE
+> Task :react-native-push-notification:compileDebugAidl NO-SOURCE
+> Task :app:compileDebugAidl NO-SOURCE
+> Task :react-native-android-sms-listener:packageDebugRenderscript NO-SOURCE
+> Task :react-native-async-storage_async-storage:packageDebugRenderscript NO-SOURCE
+> Task :react-native-permissions:packageDebugRenderscript NO-SOURCE
+> Task :react-native-push-notification:packageDebugRenderscript NO-SOURCE
+> Task :app:compileDebugRenderscript NO-SOURCE
+> Task :app:generateDebugBuildConfig
+> Task :app:javaPreCompileDebug
+> Task :react-native-android-sms-listener:writeDebugAarMetadata
+> Task :react-native-async-storage_async-storage:writeDebugAarMetadata
+> Task :react-native-permissions:writeDebugAarMetadata
+> Task :react-native-push-notification:writeDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :app:checkDebugAarMetadata
+> Task :app:checkDebugAarMetadata FAILED
+.\gradlew.bat : 
+At line:1 char:34
++ ... w.bat clean; 
+.\gradlew.bat assembleDebug 
+--console plain 2>&1 | Out-F 
+...
++                  ~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (:String  
+  ) [], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+FAILURE: Build failed with 
+an exception.
+
+* What went wrong:
+Execution failed for task 
+':app:checkDebugAarMetadata'.
+> Could not resolve all 
+files for configuration 
+':app:debugRuntimeClasspath'.
+   > Failed to transform herm
+es-android-0.72.6-debug.aar (
+com.facebook.react:hermes-and
+roid:0.72.6) to match 
+attributes {artifactType=andr
+oid-aar-metadata, com.android
+.build.api.attributes.BuildTy
+peAttr=debug, 
+org.gradle.category=library, 
+org.gradle.dependency.bundlin
+g=external, org.gradle.librar
+yelements=aar, 
+org.gradle.status=release, or
+g.gradle.usage=java-runtime}.
+      > Execution failed for 
+JetifyTransform: C:\Users\man
+ik\.gradle\caches\modules-2\f
+iles-2.1\com.facebook.react\h
+ermes-android\0.72.6\ba58640a
+418c6a8d0b082404ff46f7220e385
+ba9\hermes-android-0.72.6-deb
+ug.aar.
+         > Java heap space
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or --debug 
+option to get more log 
+output.
+> Run with --scan to get 
+full insights.
+
+* Get more help at 
+https://help.gradle.org
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+See https://docs.gradle.org/8.0.1/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD FAILED in 1m 34s
+14 actionable tasks: 9 executed, 5 up-to-date

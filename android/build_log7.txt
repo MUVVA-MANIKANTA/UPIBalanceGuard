@@ -1,0 +1,304 @@
+﻿> Task :gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:inspectClassesForKotlinIC UP-TO-DATE
+> Task :app:buildCodegenCLI SKIPPED
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generatePackageList
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :react-native-android-sms-listener:preBuild UP-TO-DATE
+> Task :react-native-android-sms-listener:preDebugBuild UP-TO-DATE
+> Task :react-native-android-sms-listener:compileDebugAidl NO-SOURCE
+> Task :react-native-async-storage_async-storage:preBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preDebugBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugAidl NO-SOURCE
+> Task :react-native-permissions:preBuild UP-TO-DATE
+> Task :react-native-permissions:preDebugBuild UP-TO-DATE
+> Task :react-native-permissions:compileDebugAidl NO-SOURCE
+> Task :react-native-push-notification:preBuild UP-TO-DATE
+> Task :react-native-push-notification:preDebugBuild UP-TO-DATE
+> Task :react-native-push-notification:compileDebugAidl NO-SOURCE
+> Task :app:compileDebugAidl NO-SOURCE
+> Task :react-native-android-sms-listener:packageDebugRenderscript NO-SOURCE
+> Task :react-native-async-storage_async-storage:packageDebugRenderscript NO-SOURCE
+> Task :react-native-permissions:packageDebugRenderscript NO-SOURCE
+> Task :react-native-push-notification:packageDebugRenderscript NO-SOURCE
+> Task :app:compileDebugRenderscript NO-SOURCE
+> Task :app:generateDebugBuildConfig
+> Task :app:javaPreCompileDebug
+> Task :react-native-android-sms-listener:writeDebugAarMetadata
+> Task :react-native-async-storage_async-storage:writeDebugAarMetadata
+> Task :react-native-permissions:writeDebugAarMetadata
+> Task :react-native-push-notification:writeDebugAarMetadata
+> Task :app:generateDebugResValues
+> Task :react-native-android-sms-listener:compileDebugRenderscript NO-SOURCE
+> Task :react-native-android-sms-listener:generateDebugResValues
+> Task :react-native-android-sms-listener:generateDebugResources
+> Task :app:checkDebugAarMetadata
+> Task :react-native-android-sms-listener:packageDebugResources
+> Task :react-native-async-storage_async-storage:compileDebugRenderscript NO-SOURCE
+> Task :react-native-async-storage_async-storage:generateDebugResValues
+> Task :react-native-async-storage_async-storage:generateDebugResources
+> Task :react-native-async-storage_async-storage:packageDebugResources
+> Task :react-native-permissions:compileDebugRenderscript NO-SOURCE
+> Task :react-native-permissions:generateDebugResValues
+> Task :react-native-permissions:generateDebugResources
+> Task :react-native-permissions:packageDebugResources
+> Task :react-native-push-notification:compileDebugRenderscript NO-SOURCE
+> Task :react-native-push-notification:generateDebugResValues
+> Task :react-native-push-notification:generateDebugResources
+> Task :react-native-push-notification:packageDebugResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:generateDebugResources
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :react-native-android-sms-listener:extractDeepLinksDebug
+> Task :react-native-async-storage_async-storage:extractDeepLinksDebug
+
+> Task :react-native-android-sms-listener:processDebugManifest
+package="com.centaurwarchief.smslistener" found in source AndroidManifest.xml: C:\Users\manik\OneDrive\B1\Vendors\UPIBalanceGuard\node_modules\react-native-android-sms-listener\android\src\main\AndroidManifest.xml.
+Setting the namespace via a source AndroidManifest.xml's package attribute is deprecated.
+Please instead set the namespace (or testNamespace) in the module's build.gradle file, as described here: https://developer.android.com/studio/build/configure-app-module#set-namespace
+This migration can be done automatically using the AGP Upgrade Assistant, please refer to https://developer.android.com/studio/build/agp-upgrade-assistant for more information.
+
+> Task :react-native-permissions:extractDeepLinksDebug
+
+> Task :react-native-async-storage_async-storage:processDebugManifest
+package="com.reactnativecommunity.asyncstorage" found in source AndroidManifest.xml: C:\Users\manik\OneDrive\B1\Vendors\UPIBalanceGuard\node_modules\@react-native-async-storage\async-storage\android\src\main\AndroidManifest.xml.
+Setting the namespace via a source AndroidManifest.xml's package attribute is deprecated.
+Please instead set the namespace (or testNamespace) in the module's build.gradle file, as described here: https://developer.android.com/studio/build/configure-app-module#set-namespace
+This migration can be done automatically using the AGP Upgrade Assistant, please refer to https://developer.android.com/studio/build/agp-upgrade-assistant for more information.
+
+> Task :react-native-push-notification:extractDeepLinksDebug
+> Task :react-native-permissions:processDebugManifest
+> Task :react-native-android-sms-listener:compileDebugLibraryResources
+
+> Task :react-native-push-notification:processDebugManifest
+package="com.dieam.reactnativepushnotification" found in source AndroidManifest.xml: C:\Users\manik\OneDrive\B1\Vendors\UPIBalanceGuard\node_modules\react-native-push-notification\android\src\main\AndroidManifest.xml.
+Setting the namespace via a source AndroidManifest.xml's package attribute is deprecated.
+Please instead set the namespace (or testNamespace) in the module's build.gradle file, as described here: https://developer.android.com/studio/build/configure-app-module#set-namespace
+This migration can be done automatically using the AGP Upgrade Assistant, please refer to https://developer.android.com/studio/build/agp-upgrade-assistant for more information.
+
+> Task :react-native-android-sms-listener:parseDebugLocalResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :react-native-async-storage_async-storage:compileDebugLibraryResources
+> Task :react-native-async-storage_async-storage:parseDebugLocalResources
+> Task :react-native-permissions:compileDebugLibraryResources
+> Task :react-native-permissions:parseDebugLocalResources
+> Task :app:processDebugManifestForPackage
+> Task :react-native-push-notification:parseDebugLocalResources
+> Task :react-native-async-storage_async-storage:generateDebugRFile
+> Task :react-native-android-sms-listener:generateDebugRFile
+> Task :react-native-push-notification:compileDebugLibraryResources
+> Task :react-native-android-sms-listener:generateDebugBuildConfig
+> Task :react-native-permissions:generateDebugRFile
+> Task :react-native-android-sms-listener:javaPreCompileDebug
+> Task :react-native-async-storage_async-storage:generateDebugBuildConfig
+> Task :react-native-push-notification:generateDebugRFile
+
+> Task :react-native-android-sms-listener:compileDebugJavaWithJavac
+.\gradlew.bat : Note: C:\User
+s\manik\OneDrive\B1\Vendors\U
+PIBalanceGuard\node_modules\r
+eact-native-android-sms-liste
+ner\android\src\main\java\com
+\centaurwarchief\smslistener\
+SmsReceiver.java uses or 
+overrides a deprecated API.
+At line:1 char:34
++ ... w.bat clean; 
+.\gradlew.bat assembleDebug 
+--console plain 2>&1 | Out-F 
+...
++                  ~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Note: C  
+  :\Users\...deprecated AP   
+ I.:String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+Note: Recompile with 
+-Xlint:deprecation for 
+details.
+
+> Task :react-native-async-storage_async-storage:javaPreCompileDebug
+> Task :react-native-permissions:checkKotlinGradlePluginConfigurationErrors
+> Task :react-native-android-sms-listener:bundleLibCompileToJarDebug
+
+> Task :react-native-async-storage_async-storage:compileDebugJavaWithJavac
+Note: C:\Users\manik\OneDrive
+\B1\Vendors\UPIBalanceGuard\n
+ode_modules\@react-native-asy
+nc-storage\async-storage\andr
+oid\src\main\java\com\reactna
+tivecommunity\asyncstorage\As
+yncStorageModule.java uses 
+or overrides a deprecated 
+API.
+Note: Recompile with 
+-Xlint:deprecation for 
+details.
+Note: C:\Users\manik\OneDrive
+\B1\Vendors\UPIBalanceGuard\n
+ode_modules\@react-native-asy
+nc-storage\async-storage\andr
+oid\src\javaPackage\java\com\
+reactnativecommunity\asyncsto
+rage\AsyncStoragePackage.java
+ uses unchecked or unsafe 
+operations.
+Note: Recompile with 
+-Xlint:unchecked for details.
+
+> Task :react-native-permissions:generateDebugBuildConfig
+> Task :react-native-async-storage_async-storage:bundleLibCompileToJarDebug
+> Task :app:processDebugResources
+> Task :react-native-permissions:javaPreCompileDebug
+> Task :react-native-push-notification:generateDebugBuildConfig
+> Task :react-native-push-notification:javaPreCompileDebug
+> Task :app:mergeDebugShaders
+
+> Task :react-native-push-notification:compileDebugJavaWithJavac
+Note: Some input files use 
+or override a deprecated API.
+Note: Recompile with 
+-Xlint:deprecation for 
+details.
+Note: C:\Users\manik\OneDrive
+\B1\Vendors\UPIBalanceGuard\n
+ode_modules\react-native-push
+-notification\android\src\mai
+n\java\com\dieam\reactnativep
+ushnotification\modules\RNPus
+hNotification.java uses 
+unchecked or unsafe 
+operations.
+Note: Recompile with 
+-Xlint:unchecked for details.
+
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :react-native-android-sms-listener:mergeDebugShaders
+> Task :react-native-android-sms-listener:compileDebugShaders NO-SOURCE
+> Task :react-native-android-sms-listener:generateDebugAssets UP-TO-DATE
+> Task :react-native-android-sms-listener:packageDebugAssets
+> Task :react-native-async-storage_async-storage:mergeDebugShaders
+> Task :react-native-async-storage_async-storage:compileDebugShaders NO-SOURCE
+> Task :react-native-async-storage_async-storage:generateDebugAssets UP-TO-DATE
+> Task :react-native-push-notification:bundleLibCompileToJarDebug
+> Task :react-native-async-storage_async-storage:packageDebugAssets
+> Task :react-native-permissions:mergeDebugShaders
+> Task :react-native-permissions:compileDebugShaders NO-SOURCE
+> Task :react-native-permissions:generateDebugAssets UP-TO-DATE
+> Task :react-native-permissions:packageDebugAssets
+> Task :react-native-push-notification:mergeDebugShaders
+> Task :react-native-push-notification:compileDebugShaders NO-SOURCE
+> Task :react-native-push-notification:generateDebugAssets UP-TO-DATE
+> Task :react-native-push-notification:packageDebugAssets
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:processDebugJavaRes NO-SOURCE
+> Task :react-native-android-sms-listener:processDebugJavaRes NO-SOURCE
+> Task :react-native-android-sms-listener:bundleLibResDebug NO-SOURCE
+> Task :react-native-async-storage_async-storage:processDebugJavaRes NO-SOURCE
+> Task :react-native-async-storage_async-storage:bundleLibResDebug NO-SOURCE
+> Task :react-native-permissions:processDebugJavaRes NO-SOURCE
+> Task :react-native-push-notification:processDebugJavaRes NO-SOURCE
+> Task :react-native-push-notification:bundleLibResDebug NO-SOURCE
+> Task :app:checkDebugDuplicateClasses
+> Task :app:desugarDebugFileDependencies
+> Task :react-native-permissions:compileDebugKotlin
+e: file:///C:/Users/manik/One
+Drive/B1/Vendors/UPIBalanceGu
+ard/node_modules/react-native
+-permissions/android/src/main
+/java/com/zoontek/rnpermissio
+ns/RNPermissionsModuleImpl.kt
+:71:54 Unresolved reference: 
+UPSIDE_DOWN_CAKE
+e: file:///C:/Users/manik/One
+Drive/B1/Vendors/UPIBalanceGu
+ard/node_modules/react-native
+-permissions/android/src/main
+/java/com/zoontek/rnpermissio
+ns/RNPermissionsModuleImpl.kt
+:72:30 Unresolved reference: 
+ACTION_MANAGE_APP_USE_FULL_SC
+REEN_INTENT
+e: file:///C:/Users/manik/One
+Drive/B1/Vendors/UPIBalanceGu
+ard/node_modules/react-native
+-permissions/android/src/main
+/java/com/zoontek/rnpermissio
+ns/RNPermissionsModuleImpl.kt
+:106:53 Unresolved 
+reference: UPSIDE_DOWN_CAKE
+e: file:///C:/Users/manik/One
+Drive/B1/Vendors/UPIBalanceGu
+ard/node_modules/react-native
+-permissions/android/src/main
+/java/com/zoontek/rnpermissio
+ns/RNPermissionsModuleImpl.kt
+:111:54 Unresolved 
+reference: 
+canUseFullScreenIntent
+e: file:///C:/Users/manik/One
+Drive/B1/Vendors/UPIBalanceGu
+ard/node_modules/react-native
+-permissions/android/src/main
+/java/com/zoontek/rnpermissio
+ns/RNPermissionsPackage.kt:28
+:9 No value passed for 
+parameter 'p6'
+
+> Task :app:mergeExtDexDebug
+> Task :react-native-permissions:compileDebugKotlin FAILED
+
+FAILURE: Build failed with 
+an exception.
+
+* What went wrong:
+Execution failed for task ':r
+eact-native-permissions:compi
+leDebugKotlin'.
+> A failure occurred while 
+executing org.jetbrains.kotli
+n.compilerRunner.GradleCompil
+erRunnerWithWorkers$GradleKot
+linCompilerWorkAction
+   > Compilation error. See 
+log for more details
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or --debug 
+option to get more log 
+output.
+> Run with --scan to get 
+full insights.
+
+* Get more help at 
+https://help.gradle.org
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+See https://docs.gradle.org/8.0.1/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD FAILED in 1m 28s
+80 actionable tasks: 75 executed, 5 up-to-date

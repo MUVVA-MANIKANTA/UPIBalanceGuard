@@ -1,0 +1,54 @@
+﻿> Task :gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:processResources
+> Task :gradle-plugin:classes
+> Task :gradle-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:inspectClassesForKotlinIC UP-TO-DATE
+.\gradlew.bat : 
+At line:1 char:34
++ ... w.bat clean; 
+.\gradlew.bat assembleDebug 
+--console plain 2>&1 | Out-F 
+...
++                  ~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (:String  
+  ) [], RemoteException
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+FAILURE: Build failed with 
+an exception.
+
+* Where:
+Build file 'C:\Users\manik\On
+eDrive\B1\Vendors\UPIBalanceG
+uard\android\build.gradle' 
+line: 39
+
+* What went wrong:
+A problem occurred 
+configuring project ':app'.
+> Could not get unknown 
+property 'org' for project 
+':app' of type 
+org.gradle.api.Project.
+
+* Try:
+> Run with --stacktrace 
+option to get the stack 
+trace.
+> Run with --info or --debug 
+option to get more log 
+output.
+> Run with --scan to get 
+full insights.
+
+* Get more help at 
+https://help.gradle.org
+
+BUILD FAILED in 6s
+5 actionable tasks: 1 executed, 4 up-to-date

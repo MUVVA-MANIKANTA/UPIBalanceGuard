@@ -1,0 +1,241 @@
+﻿> Task :gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:inspectClassesForKotlinIC UP-TO-DATE
+WARNING:We recommend using a newer Android Gradle plugin to use compileSdk = 34
+
+This Android Gradle plugin (7.4.2) was tested up to compileSdk = 33
+
+This warning can be suppressed by adding
+    android.suppressUnsupportedCompileSdk=34
+to this project's gradle.properties
+
+The build will continue, but you are strongly encouraged to update your project to
+use a newer Android Gradle Plugin that has been tested with compileSdk = 34
+WARNING:We recommend using a newer Android Gradle plugin to use compileSdk = 34
+
+This Android Gradle plugin (7.4.2) was tested up to compileSdk = 33
+
+This warning can be suppressed by adding
+    android.suppressUnsupportedCompileSdk=34
+to this project's gradle.properties
+
+The build will continue, but you are strongly encouraged to update your project to
+use a newer Android Gradle Plugin that has been tested with compileSdk = 34
+> Task :app:buildCodegenCLI SKIPPED
+> Task :app:generateCodegenSchemaFromJavaScript SKIPPED
+> Task :app:generateCodegenArtifactsFromSchema SKIPPED
+> Task :app:generatePackageList
+> Task :app:preBuild
+> Task :app:preDebugBuild
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :react-native-android-sms-listener:preBuild UP-TO-DATE
+> Task :react-native-android-sms-listener:preDebugBuild UP-TO-DATE
+> Task :react-native-android-sms-listener:compileDebugAidl NO-SOURCE
+> Task :react-native-async-storage_async-storage:preBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:preDebugBuild UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugAidl NO-SOURCE
+> Task :react-native-permissions:preBuild UP-TO-DATE
+> Task :react-native-permissions:preDebugBuild UP-TO-DATE
+> Task :react-native-permissions:compileDebugAidl NO-SOURCE
+> Task :react-native-push-notification:preBuild UP-TO-DATE
+> Task :react-native-push-notification:preDebugBuild UP-TO-DATE
+> Task :react-native-push-notification:compileDebugAidl NO-SOURCE
+> Task :app:compileDebugAidl NO-SOURCE
+> Task :react-native-android-sms-listener:packageDebugRenderscript NO-SOURCE
+> Task :react-native-async-storage_async-storage:packageDebugRenderscript NO-SOURCE
+> Task :react-native-permissions:packageDebugRenderscript NO-SOURCE
+> Task :react-native-push-notification:packageDebugRenderscript NO-SOURCE
+> Task :app:compileDebugRenderscript NO-SOURCE
+> Task :app:generateDebugBuildConfig UP-TO-DATE
+> Task :app:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-android-sms-listener:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-async-storage_async-storage:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-permissions:writeDebugAarMetadata UP-TO-DATE
+> Task :react-native-push-notification:writeDebugAarMetadata UP-TO-DATE
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+> Task :app:generateDebugResValues UP-TO-DATE
+> Task :react-native-android-sms-listener:compileDebugRenderscript NO-SOURCE
+> Task :react-native-android-sms-listener:generateDebugResValues UP-TO-DATE
+> Task :react-native-android-sms-listener:generateDebugResources UP-TO-DATE
+> Task :react-native-android-sms-listener:packageDebugResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugRenderscript NO-SOURCE
+> Task :react-native-async-storage_async-storage:generateDebugResValues UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:packageDebugResources UP-TO-DATE
+> Task :react-native-permissions:compileDebugRenderscript NO-SOURCE
+> Task :react-native-permissions:generateDebugResValues UP-TO-DATE
+> Task :react-native-permissions:generateDebugResources UP-TO-DATE
+> Task :react-native-permissions:packageDebugResources UP-TO-DATE
+> Task :react-native-push-notification:compileDebugRenderscript NO-SOURCE
+> Task :react-native-push-notification:generateDebugResValues UP-TO-DATE
+> Task :react-native-push-notification:generateDebugResources UP-TO-DATE
+> Task :react-native-push-notification:packageDebugResources UP-TO-DATE
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+> Task :app:generateDebugResources UP-TO-DATE
+> Task :app:mergeDebugResources UP-TO-DATE
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-android-sms-listener:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-android-sms-listener:processDebugManifest UP-TO-DATE
+> Task :react-native-async-storage_async-storage:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:processDebugManifest UP-TO-DATE
+> Task :react-native-permissions:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-permissions:processDebugManifest UP-TO-DATE
+> Task :react-native-push-notification:extractDeepLinksDebug UP-TO-DATE
+> Task :react-native-push-notification:processDebugManifest UP-TO-DATE
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :react-native-android-sms-listener:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-android-sms-listener:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-android-sms-listener:generateDebugRFile UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugRFile UP-TO-DATE
+> Task :react-native-permissions:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-permissions:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-permissions:generateDebugRFile UP-TO-DATE
+> Task :react-native-push-notification:compileDebugLibraryResources UP-TO-DATE
+> Task :react-native-push-notification:parseDebugLocalResources UP-TO-DATE
+> Task :react-native-push-notification:generateDebugRFile UP-TO-DATE
+> Task :react-native-android-sms-listener:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-android-sms-listener:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-android-sms-listener:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-android-sms-listener:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-async-storage_async-storage:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-async-storage_async-storage:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-permissions:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-permissions:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-permissions:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-permissions:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :react-native-push-notification:generateDebugBuildConfig UP-TO-DATE
+> Task :react-native-push-notification:javaPreCompileDebug UP-TO-DATE
+> Task :react-native-push-notification:compileDebugJavaWithJavac UP-TO-DATE
+> Task :react-native-push-notification:bundleLibCompileToJarDebug UP-TO-DATE
+> Task :app:mergeDebugShaders UP-TO-DATE
+> Task :app:compileDebugShaders NO-SOURCE
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :react-native-android-sms-listener:mergeDebugShaders UP-TO-DATE
+> Task :react-native-android-sms-listener:compileDebugShaders NO-SOURCE
+> Task :react-native-android-sms-listener:generateDebugAssets UP-TO-DATE
+> Task :react-native-android-sms-listener:packageDebugAssets UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeDebugShaders UP-TO-DATE
+> Task :react-native-async-storage_async-storage:compileDebugShaders NO-SOURCE
+> Task :react-native-async-storage_async-storage:generateDebugAssets UP-TO-DATE
+> Task :react-native-async-storage_async-storage:packageDebugAssets UP-TO-DATE
+> Task :react-native-permissions:mergeDebugShaders UP-TO-DATE
+> Task :react-native-permissions:compileDebugShaders NO-SOURCE
+> Task :react-native-permissions:generateDebugAssets UP-TO-DATE
+> Task :react-native-permissions:packageDebugAssets UP-TO-DATE
+> Task :react-native-push-notification:mergeDebugShaders UP-TO-DATE
+> Task :react-native-push-notification:compileDebugShaders NO-SOURCE
+> Task :react-native-push-notification:generateDebugAssets UP-TO-DATE
+> Task :react-native-push-notification:packageDebugAssets UP-TO-DATE
+> Task :app:mergeDebugAssets UP-TO-DATE
+> Task :app:compressDebugAssets UP-TO-DATE
+> Task :app:processDebugJavaRes NO-SOURCE
+> Task :react-native-android-sms-listener:processDebugJavaRes NO-SOURCE
+> Task :react-native-android-sms-listener:bundleLibResDebug NO-SOURCE
+> Task :react-native-async-storage_async-storage:processDebugJavaRes NO-SOURCE
+> Task :react-native-async-storage_async-storage:bundleLibResDebug NO-SOURCE
+> Task :react-native-permissions:processDebugJavaRes NO-SOURCE
+> Task :react-native-permissions:bundleLibResDebug NO-SOURCE
+> Task :react-native-push-notification:processDebugJavaRes NO-SOURCE
+> Task :react-native-push-notification:bundleLibResDebug NO-SOURCE
+> Task :app:mergeDebugJavaResource UP-TO-DATE
+> Task :app:checkDebugDuplicateClasses UP-TO-DATE
+> Task :app:desugarDebugFileDependencies UP-TO-DATE
+> Task :app:mergeExtDexDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :react-native-android-sms-listener:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :react-native-permissions:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :react-native-push-notification:bundleLibRuntimeToJarDebug UP-TO-DATE
+> Task :app:mergeDebugJniLibFolders UP-TO-DATE
+> Task :react-native-android-sms-listener:mergeDebugJniLibFolders UP-TO-DATE
+> Task :react-native-android-sms-listener:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-android-sms-listener:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :app:mergeLibDexDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeDebugJniLibFolders UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-async-storage_async-storage:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :react-native-permissions:mergeDebugJniLibFolders UP-TO-DATE
+> Task :react-native-permissions:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-permissions:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :react-native-push-notification:mergeDebugJniLibFolders UP-TO-DATE
+> Task :react-native-push-notification:mergeDebugNativeLibs NO-SOURCE
+> Task :react-native-push-notification:copyDebugJniLibsProjectOnly UP-TO-DATE
+> Task :app:mergeDebugNativeLibs UP-TO-DATE
+> Task :app:stripDebugDebugSymbols UP-TO-DATE
+> Task :app:validateSigningDebug UP-TO-DATE
+> Task :app:writeDebugAppMetadata UP-TO-DATE
+> Task :app:writeDebugSigningConfigVersions UP-TO-DATE
+> Task :react-native-android-sms-listener:stripDebugDebugSymbols NO-SOURCE
+> Task :react-native-android-sms-listener:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :react-native-android-sms-listener:extractDebugAnnotations UP-TO-DATE
+> Task :react-native-android-sms-listener:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :react-native-android-sms-listener:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-android-sms-listener:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :react-native-android-sms-listener:prepareDebugArtProfile UP-TO-DATE
+> Task :react-native-android-sms-listener:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-android-sms-listener:mergeDebugJavaResource UP-TO-DATE
+> Task :react-native-android-sms-listener:syncDebugLibJars UP-TO-DATE
+> Task :react-native-android-sms-listener:bundleDebugAar UP-TO-DATE
+> Task :react-native-android-sms-listener:assembleDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:stripDebugDebugSymbols NO-SOURCE
+> Task :react-native-async-storage_async-storage:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :react-native-async-storage_async-storage:extractDebugAnnotations UP-TO-DATE
+> Task :react-native-async-storage_async-storage:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :react-native-async-storage_async-storage:prepareDebugArtProfile UP-TO-DATE
+> Task :react-native-async-storage_async-storage:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-async-storage_async-storage:mergeDebugJavaResource UP-TO-DATE
+> Task :react-native-async-storage_async-storage:syncDebugLibJars UP-TO-DATE
+> Task :react-native-async-storage_async-storage:bundleDebugAar UP-TO-DATE
+> Task :react-native-async-storage_async-storage:assembleDebug UP-TO-DATE
+> Task :react-native-permissions:stripDebugDebugSymbols NO-SOURCE
+> Task :react-native-permissions:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :react-native-permissions:extractDebugAnnotations UP-TO-DATE
+> Task :react-native-permissions:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :react-native-permissions:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-permissions:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :react-native-permissions:prepareDebugArtProfile UP-TO-DATE
+> Task :react-native-permissions:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-permissions:mergeDebugJavaResource UP-TO-DATE
+> Task :react-native-permissions:syncDebugLibJars UP-TO-DATE
+> Task :react-native-permissions:bundleDebugAar UP-TO-DATE
+> Task :react-native-permissions:assembleDebug UP-TO-DATE
+> Task :react-native-push-notification:stripDebugDebugSymbols NO-SOURCE
+> Task :react-native-push-notification:copyDebugJniLibsProjectAndLocalJars UP-TO-DATE
+> Task :react-native-push-notification:extractDebugAnnotations UP-TO-DATE
+> Task :react-native-push-notification:extractDeepLinksForAarDebug UP-TO-DATE
+> Task :react-native-push-notification:mergeDebugGeneratedProguardFiles UP-TO-DATE
+> Task :react-native-push-notification:mergeDebugConsumerProguardFiles UP-TO-DATE
+> Task :react-native-push-notification:prepareDebugArtProfile UP-TO-DATE
+> Task :react-native-push-notification:prepareLintJarForPublish UP-TO-DATE
+> Task :react-native-push-notification:mergeDebugJavaResource UP-TO-DATE
+> Task :react-native-push-notification:syncDebugLibJars UP-TO-DATE
+> Task :react-native-push-notification:bundleDebugAar UP-TO-DATE
+> Task :react-native-push-notification:assembleDebug UP-TO-DATE
+> Task :app:processDebugManifestForPackage
+> Task :app:processDebugResources
+> Task :app:compileDebugJavaWithJavac
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:createDebugApkListingFileRedirect UP-TO-DATE
+> Task :app:assembleDebug
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+See https://docs.gradle.org/8.0.1/userguide/command_line_interface.html#sec:command_line_warnings
+
+BUILD SUCCESSFUL in 16s
+145 actionable tasks: 9 executed, 136 up-to-date
